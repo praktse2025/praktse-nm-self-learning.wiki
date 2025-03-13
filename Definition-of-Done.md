@@ -15,7 +15,7 @@
 
 # Programm
 * Alle vom Kunden veräußerten Anforderungen an die Funktionalität und Qualität der Software sind in Gänze umgesetzt
-* Alle Akzeptanzkriterien wurden erfüllt
+    * Alle Akzeptanzkriterien wurden erfüllt
 * Jede Abweichungen von den ursprünglich geäußerten Anforderungen werden vorher mit dem Kunden besprochen und von ihm abgesegnet
 * Die Anwenderoberfläche wurde vom Kunden abgesegnet
 * Dies beinhaltet Funktionsweise, Layout und Design der UI Elemente
