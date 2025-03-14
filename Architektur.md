@@ -48,7 +48,7 @@ Grobe übersicht über das handling der Datenbankstruktur innerhalb des projekts
 
 ## 5. Technical Debt und sustainability
 
-Es ist zu erwarten dass bei einem Neueinstieg in ein bereits existierendes Projekt technical debt entsteht. Um technical debt abzubauen, versuchen wir einen dedizierten Sprint für den cleanup und refactoring etc. einzuplanen. 
+Es ist zu erwarten dass bei einem Neueinstieg in ein bereits existierendes Projekt (brownfield) technical debt entsteht. Um technical debt abzubauen, versuchen wir einen dedizierten Sprint für den cleanup und refactoring etc. einzuplanen. 
 
 ## 6. Testing
 
