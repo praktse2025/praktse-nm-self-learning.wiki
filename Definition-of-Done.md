@@ -1,6 +1,6 @@
 # Code
 ## Source Code
-* Code entspricht den vorher festgelegten Code Style Standards
+* Code entspricht dem Code Style Guide
 * Nicht selbsterklärender Code soll so dokumentiert/kommentiert werden, sodass andere Entwickler ihn ohne große Probleme verstehen können
 
 ## Tests
@@ -20,3 +20,4 @@
     * Alle Akzeptanzkriterien wurden erfüllt
 * Die Anwenderoberfläche wurde vom Kunden abgesegnet
     * Dies beinhaltet Funktionsweise, Layout und Design der UI Elemente
+    * Das Design der Elemente soll die UI/UX Guidelines berücksichtigen (https://github.com/e-Learning-by-SSE/nm-self-learning/wiki/UI-UX-Design-Guidelines)
