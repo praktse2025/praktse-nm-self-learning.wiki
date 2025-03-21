@@ -6,12 +6,10 @@
 ## Tests
 * Es wurden Unit-Tests für alle relevanten Komponenten erstellt
 * Der Code besteht alle implementierten Tests (in der CI/CD Pipeline)
-* Test Coverage Anforderung wird eingehalten
 * AAA pattern testing
 
 ## Contribution
 * Commits/Checkins/PRs werden entweder im Pair getätigt, oder vorher nochmals von einem anderen Entwickler reviewed und als den Qualitätsstandards entsprechend befunden
-* Vor PR werden die Änderungen von einem Entwickler, der den Code NICHT geschrieben hat vorher reviewed (erstmal so ausprobieren, falls es zu viele Zeit benötigt, kann es auch bei 4 Augen Prinzip bleiben)
 * Jeder PR enthält eine Beschreibung, die die Änderungen erklärt
 * Die Contribution Guidelines werden eingehalten (lieber explizit, anstatt auf andere Dokumente zu verweisen -> als Checkliste)
 
