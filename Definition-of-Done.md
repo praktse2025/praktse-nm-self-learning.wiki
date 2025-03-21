@@ -1,6 +1,6 @@
 # Code
 ## Source Code
-* Code entspricht dem Code Style Guide
+* Code entspricht dem Code Style Guide (Contribution Guidelines)
 * Nicht selbsterklärender Code soll so dokumentiert/kommentiert werden, sodass andere Entwickler ihn ohne große Probleme verstehen können
 
 ## Tests
