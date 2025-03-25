@@ -7,6 +7,7 @@
 * Es wurden Unit-Tests für alle relevanten Komponenten erstellt
 * Der Code besteht alle implementierten Tests (in der CI/CD Pipeline)
 * AAA pattern testing
+* Test you can believe in: Line Coverage von mindestens 95%
 
 ## Contribution
 * Commits/Checkins/PRs werden entweder im Pair getätigt, oder vorher nochmals von einem anderen Entwickler reviewed und als den Qualitätsstandards entsprechend befunden
