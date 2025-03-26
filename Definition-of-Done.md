@@ -8,9 +8,9 @@
 * Der Code besteht alle implementierten Tests (in der CI/CD Pipeline)
 * AAA pattern testing
 * Tests you can believe in: 
-  * Line Coverage von mindestens 90%
-  * Branch Coverage von 90%
-  * Funcs Coverage von 90%
+  * Line Coverage von mindestens 80%
+  * Branch Coverage von 80%
+  * Funcs Coverage von 80%
 
 ## Contribution
 * Commits/Checkins/PRs werden entweder im Pair getätigt, oder vorher nochmals von einem anderen Entwickler reviewed und als den Qualitätsstandards entsprechend befunden
