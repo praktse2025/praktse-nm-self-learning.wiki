@@ -9,6 +9,7 @@
 ### 1. **Technologie- und Plattformentscheidungen**
 
 Technologien wie React, Tailwind, NodeJs, Prisma etc. ist bereits vorgegeben (brownfield development). Plattform sind lokal in einer Testumgebung auf einem omen Laptop aufgesetzt.
+Auf Wunsche des Kunden switch das Projekt von ollama auf openWebUi als ollama Wrapper der für die Authentifizierung zuständig ist. 
 Architektur sollte seperat in microservices (einzelne webpages) entwickelt werden. 
 
 ### 2. **Architekturdesign und Systemstruktur**
@@ -17,14 +18,14 @@ Schichtarchitektur wird auch von dem Projekt vorgegeben, Trennung mit seperaten 
 
 ### 3. **Design-Entscheidungen und Patterns**
 
-Das Projekt folgt keinem klar definierten design-pattern für web-development. 
+Das Projekt folgt keinem klar definierten design-pattern für web-development (3-Schicht Architektur ?). 
 Naming Conventions:
 
 - We use package-by-feature naming for libs and directories.(übernommen)
 
 ### 4. Datenbank Architektur und Frontend Daten
 
-Frontend Daten im Adminbereich für Ollama Konfiguration werden von einem lokalen/cloud Server gepullt und displayed. In der lokalen Datenbank werden nur relevante Credentials für die Zuweisung der Server und die autorisierten Ollama-Modelle gespeichert. 
+Frontend Daten im Adminbereich für Ollama Konfiguration werden von Enpoints gepullt und displayed. In der lokalen Datenbank werden nur relevante Credentials für die Zuweisung der Server und die autorisierten Ollama-Modelle gespeichert. 
 
 ```sql
 model OllamaCredentials {
@@ -48,7 +49,7 @@ Grobe übersicht über das handling der Datenbankstruktur innerhalb des projekts
 
 ## 5. Technical Debt und sustainability
 
-Es ist zu erwarten dass bei einem Neueinstieg in ein bereits existierendes Projekt (brownfield) technical debt entsteht. Um technical debt abzubauen, versuchen wir einen dedizierten Sprint für den cleanup und refactoring etc. einzuplanen. 
+Es ist zu erwarten dass bei einem Neueinstieg in ein bereits existierendes Projekt (brownfield) technical debt entsteht. Um mit technical debt umzugehen haben wir definitions of done erarbeitet die sowohl code quality als auch test coverage mit jenkins beinhalten. 
 
 ## 6. Testing
 
