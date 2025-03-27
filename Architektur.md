@@ -49,7 +49,8 @@ Grobe übersicht über das handling der Datenbankstruktur innerhalb des projekts
 
 ## 5. Technical Debt und sustainability
 
-Es ist zu erwarten dass bei einem Neueinstieg in ein bereits existierendes Projekt (brownfield) technical debt entsteht. Um mit technical debt umzugehen haben wir definitions of done erarbeitet die sowohl code quality als auch test coverage mit jenkins beinhalten. 
+Es ist zu erwarten dass bei einem Neueinstieg in ein bereits existierendes Projekt (brownfield) technical debt entsteht. Um mit technical debt umzugehen haben wir definitions of done erarbeitet die sowohl code quality als auch test coverage durch jest. 
+Um generelle Conde-Quality zu gewährleisten wird im Pair-Programming gearbeitet und jeder Pull request von einem unabhängigen Entwickler reviewed und approved. 
 
 ## 6. Testing
 
