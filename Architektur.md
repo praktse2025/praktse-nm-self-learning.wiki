@@ -59,3 +59,16 @@ Um generelle Conde-Quality zu gewährleisten wird im Pair-Programming gearbeitet
 
 Wir benutzen Jest für javascript/typescript testing und Jenkins für automatisiertes Testing auf git mit Fokus auf Schnelligkeit und Coverage.
 Tests werden für einzelne Komponenten geschrieben und folgen dem Schema: ``component.spec.tsx``und testen nur Elemente/Funktionen innerhalb des Komponenten.
+Tests werden durch ``describe``-Blöcke in grobe Komponenten unterteilt und dann innerhalb der describes in ``it``-Blöcken verfeinert.
+Beispiel:
+```
+describe("ai-configuration Components", () => {
+	describe("getUpdatedCredentials", () => {
+		afterEach(() => {
+			jest.clearAllMocks();
+		});
+
+		it("should update credentials with new models if available", async () => {
+			//inhalt
+...
+```
