@@ -69,6 +69,5 @@ describe("ai-configuration Components", () => {
 		});
 
 		it("should update credentials with new models if available", async () => {
-			//inhalt
-...
+			//inhalt...
 ```
