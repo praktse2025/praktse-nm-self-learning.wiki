@@ -71,3 +71,5 @@ describe("ai-configuration Components", () => {
 		it("should update credentials with new models if available", async () => {
 			//inhalt...
 ```
+
+Wir erwarten eine gewisse Code-Coverage (Branch, func, line) die in der Definitions of Done festgehalten sind.
