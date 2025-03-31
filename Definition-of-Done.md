@@ -15,7 +15,7 @@
 ## Contribution
 * Commits/Checkins/PRs werden entweder im Pair getätigt, oder vorher nochmals von einem anderen Entwickler reviewed und als den Qualitätsstandards entsprechend befunden
 * Jeder PR enthält eine Beschreibung, die die Änderungen erklärt
-* Die Contribution Guidelines werden eingehalten (lieber explizit, anstatt auf andere Dokumente zu verweisen -> als Checkliste)
+* Die Contribution Guidelines werden eingehalten
 
 # Programm
 * Alle vom Kunden veräußerten Anforderungen an die Funktionalität und Qualität der Software sind in Gänze umgesetzt
