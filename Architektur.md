@@ -47,6 +47,9 @@ Entscheidungen für Datenbank-Strukturen und Frontend werden iterativ getroffen 
 Grobe übersicht über das handling der Datenbankstruktur innerhalb des projekts und auf einzelnen webpages über router (siehe UML)
 ![image.png](Architektur%201b2c2a1e5d44808daf7ec75526260bbf/image.png)
 
+Datenbank zugriffe geschehen für einzelne Funktionalitäten an Router Schnittstellen, sie folgen dem naming scheme: ``routername.router.ts`. Router werden in der app.ts definiert und kriegen dort einen globalen nickname. Dieser kann dann public über trpc.routername.method aufgerufen werden.
+Router definieren ausserdem ihre eigenen zod.schemas für die Datenübergabe mit ``z.object("zod objekt")``, diese Schemas bestimmen dann die Daten die übergeben werden oder die der Nutzer erhält.
+
 ## 5. Technical Debt und sustainability
 
 Es ist zu erwarten dass bei einem Neueinstieg in ein bereits existierendes Projekt (brownfield) technical debt entsteht. Um mit technical debt umzugehen haben wir definitions of done erarbeitet die sowohl code quality als auch test coverage durch jest. 
@@ -55,3 +58,4 @@ Um generelle Conde-Quality zu gewährleisten wird im Pair-Programming gearbeitet
 ## 6. Testing
 
 Wir benutzen Jest für javascript/typescript testing und Jenkins für automatisiertes Testing auf git mit Fokus auf Schnelligkeit und Coverage.
+Tests werden für einzelne Komponenten geschrieben und folgen dem Schema: ``component.spec.tsx``und testen nur Elemente/Funktionen innerhalb des Komponenten.
