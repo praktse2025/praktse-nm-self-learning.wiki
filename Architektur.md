@@ -47,7 +47,7 @@ Entscheidungen für Datenbank-Strukturen und Frontend werden iterativ getroffen 
 Grobe übersicht über das handling der Datenbankstruktur innerhalb des projekts und auf einzelnen webpages über router (siehe UML)
 ![image.png](Architektur%201b2c2a1e5d44808daf7ec75526260bbf/image.png)
 
-Datenbank zugriffe geschehen für einzelne Funktionalitäten an Router Schnittstellen, sie folgen dem naming scheme: ``routername.router.ts`. Router werden in der app.ts definiert und kriegen dort einen globalen nickname. Dieser kann dann public über trpc.routername.method aufgerufen werden.
+Datenbank zugriffe geschehen für einzelne Funktionalitäten an Router Schnittstellen, sie folgen dem naming scheme: ``routername.router.ts``. Router werden in der app.ts definiert und kriegen dort einen globalen nickname. Dieser kann dann public über trpc.routername.method aufgerufen werden.
 Router definieren ausserdem ihre eigenen zod.schemas für die Datenübergabe mit ``z.object("zod objekt")``, diese Schemas bestimmen dann die Daten die übergeben werden oder die der Nutzer erhält.
 
 ## 5. Technical Debt und sustainability
